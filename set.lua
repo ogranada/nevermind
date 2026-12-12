@@ -39,5 +39,5 @@ vim.opt.mouse = 'a'
 
 vim.opt.showmode = false
 
-vim.cmd("language en_us.UTF-8")
+vim.api.nvim_exec2('language en_US.UTF-8', {})
 
